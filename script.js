@@ -25,8 +25,11 @@ document.addEventListener('DOMContentLoaded', function() {
         // Create a new button element for removing the task
         const removeButton = document.createElement('button');
         removeButton.textContent = "Remove";
-        removeButton.className = 'remove-btn';
 
+         // Use classList.add instead of className
+        removeButton.classList.add('remove-btn');
+
+        
         // Assign an onclick event to remove the li element
         removeButton.onclick = function() {
             taskList.removeChild(li);
